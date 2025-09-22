@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; padding: 20px; background: #f7f7f8; }
+.container { max-width: 1000px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 8px; }
+.form label { display:block; margin-bottom:10px; }
+.form input { width: 100%; padding: 8px; margin-top: 6px; box-sizing: border-box; }
+.form button { margin-top: 12px; padding: 10px 16px; }
+.box { margin-top: 20px; padding: 12px; background: #fafafa; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { padding: 8px; border: 1px solid #ddd; text-align: left; }
+.group, .theme { margin: 8px 0; }
+.error { color: red; }
